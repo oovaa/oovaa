@@ -71,10 +71,10 @@
 <table>
   <tr>
     <td width="50%">
-      <img height="180em" src="https://github-readme-stats.vercel.app/api?username=oovaa&show_icons=true&bg_color=0b0f19&title_color=7aa2f7&text_color=c0caf5&icon_color=7aa2f7&hide_border=true&include_all_commits=true&count_private=true" />
+      <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oovaa&theme=prussian" />
     </td>
     <td width="50%">
-      <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oovaa&layout=compact&bg_color=0b0f19&title_color=7aa2f7&text_color=c0caf5&hide_border=true&langs_count=6" />
+      <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=oovaa&theme=prussian" />
     </td>
   </tr>
 </table>
